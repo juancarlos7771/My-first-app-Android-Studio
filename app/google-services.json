@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "146946740671",
+    "firebase_url": "https://juancaec4-default-rtdb.firebaseio.com",
+    "project_id": "juancaec4",
+    "storage_bucket": "juancaec4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146946740671:android:16700056e22f90a23a910a",
+        "android_client_info": {
+          "package_name": "com.example.mymarketstore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "146946740671-hhkcbna3su0jdgd0qjoi7be7gh6q9p64.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqighlHLIFRHANa1k86eb2PCTWkTkhJwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "146946740671-hhkcbna3su0jdgd0qjoi7be7gh6q9p64.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
